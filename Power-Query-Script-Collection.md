@@ -1,0 +1,1 @@
+> A collection of quality of life functions and scripts for Power Query.
